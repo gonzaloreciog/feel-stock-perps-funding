@@ -1,5 +1,7 @@
 # Who pays funding on stock perps over a weekend?
 
+> **[Weekend and midweek funding across 40 weeks in 2026](2026/README.md)** · Compare 280 pairs from seven stock perps, including the 21 weekend observations below. The December study and its original files remain available [as first published](https://github.com/gonzaloreciog/feel-stock-perps-funding/tree/v2026.12).
+
 **Feel.cash · December 28, 2026 · Seven equity perpetuals on Hyperliquid**
 
 The side paying funding switched at least once in **all 21 contract-weekends** we checked. For 18 of them, someone looking only at the first and last payments would have seen the same side pay both times.

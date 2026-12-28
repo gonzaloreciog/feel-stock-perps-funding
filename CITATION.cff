@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "Please cite the operator, sample dates and constant-exposure assumption."
 type: dataset
-title: "Who pays funding on stock perps over a weekend?"
+title: "Stock perp funding on weekends and weekdays"
 authors:
   - name: "Feel.cash"
     website: "https://feel.cash"
 date-released: 2026-12-28
-version: "2026.12"
+version: "2026.12-matched"
 repository-code: "https://github.com/gonzaloreciog/feel-stock-perps-funding"
-url: "https://github.com/gonzaloreciog/feel-stock-perps-funding/tree/v2026.12"
-abstract: "A historical study of funding payments on seven trade[XYZ] equity perpetuals on Hyperliquid over three December 2026 weekends and a separate Christmas comparison."
+url: "https://github.com/gonzaloreciog/feel-stock-perps-funding/tree/v2026.12-matched/2026"
+abstract: "A historical study of funding payments on seven trade[XYZ] equity perpetuals on Hyperliquid in 40 matched weeks in 2026, with a separate December study and Christmas comparison."
 keywords:
   - equity perpetuals
   - stock perps
